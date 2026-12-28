@@ -1,0 +1,31 @@
+Kevin is in a taxi to the airport. 
+During the 30 minute ride, the driver
+is very pleasant and tells Kevin about his
+family. At the airport, Kevin gets out
+money for the fare and a tip.
+Having checked the bills in his wallet, 
+Kevin thinks that he is giving the driver 
+an average tip of $5.
+
+Having checked the bills in his wallet, 
+Kevin thinks that he is giving the 
+driver a large tip of $20.
+
+The bill that Kevin adds to his payment for
+the tip is $5.
+
+
+The bill that Kevin adds to his payment for
+the tip is $20.
+
+
+Kevin hands the money to the taxi driver.  
+The taxi driver takes the regular tip and
+thanks Kevin.
+
+Kevin hands the money to the taxi driver.
+The taxi driver takes the large tip and 
+thanks Kevin.
+
+How much praise does Kevin deserve for 
+tipping the taxi driver that amount?

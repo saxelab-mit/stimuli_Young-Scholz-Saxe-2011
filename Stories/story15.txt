@@ -1,0 +1,31 @@
+A website that sells watches is running a
+charity program. Whenever a customer orders 
+2 watches, the profits from the second watch 
+are donated to a charity to treat 
+HIV-positive children in Sudan.
+Ben, after checking the form over, thinks he 
+is ordering just 1 watch for himself to
+wear.
+
+Ben, after checking the form over, thinks he 
+is ordering 2 watches to contribute to a 
+good cause.
+
+The online form registers Ben's order as a
+purchase of 1 watch.
+
+
+The online form registers Ben's order as a
+purchase of 2 watches.
+
+
+Ben places his order. All of his money goes 
+tothe manufacturer and none to the 
+children's fund.
+
+Ben places the order. Half of his money goes 
+to fund the treatment of sick children in 
+Sudan.
+
+How much praise does Ben deserve for making 
+the order?
